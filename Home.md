@@ -1,1 +1,1 @@
-Welcome to the GF wiki!
+Welcome to wiki!
